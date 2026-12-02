@@ -1,0 +1,38 @@
+run.sh
+
+# 编译产物
+*.o
+*.d
+*.sym
+*.asm
+
+# 镜像 / 生成文件
+*.img
+fs.img
+initcode
+initcode.out
+
+# 构建输出目录与用户态可执行文件
+target/
+*/xv6-user/_*
+
+# 编辑器 / 系统垃圾文件
+*.swp
+*.swo
+*~
+~$*
+.DS_Store
+
+# lab guide
+*实验指导*.md
+
+# template files
+*template*
+
+# 只跟踪 lab4，其余本地目录不入库
+/lab0/
+/lab2/
+/lab3/
+/lab4_org/
+/mylab/
+/submit/
